@@ -315,7 +315,7 @@ GNU-EFI headers, `crt0-efi-x86_64.o`, and ELF-to-PE conversion are not required 
 | `builder reports "Invalid EFI image"` | The input must be a 64-bit EFI application (PE32+, subsystem `10`). Check it with `objdump -p`. |
 | QEMU boots to shell | Place the image at `disk/EFI/BOOT/BOOTX64.EFI` and verify the OVMF firmware path. |
 | `overlay corrupted` error in loader | Ensure the builder and loader use matching overlay layouts and key-size conventions. |
-| `file size too large` | The builder's default maximum input size is 8 MiB; adjust its configured limit if appropriate. |
+| `file size too large` | The builder's default maximum input size is 16 MiB; adjust its configured limit if appropriate. |
 
 ---
 
@@ -476,7 +476,7 @@ original.efi  →  efildr-original.efi
 | Упаковщик сообщает `Invalid EFI image` | Входной файл должен быть 64-битным EFI-приложением (PE32+, subsystem `10`). Проверь его через `objdump -p`. |
 | QEMU загружается в EFI Shell | Проверь расположение `disk/EFI/BOOT/BOOTX64.EFI` и путь к OVMF. |
 | Ошибка `overlay corrupted` | Убедись, что версии загрузчика и упаковщика используют одинаковую структуру overlay и соглашения о размере ключа. |
-| `file size too large` | По умолчанию максимальный размер входного файла упаковщика — 8 MiB; при необходимости измени настроенный лимит. |
+| `file size too large` | По умолчанию максимальный размер входного файла упаковщика — 16 MiB; при необходимости измени настроенный лимит. |
 
 ---
 
