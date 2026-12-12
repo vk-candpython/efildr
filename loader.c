@@ -413,7 +413,7 @@ DEC_FUNC(BOOLEAN) AntiVM(EFI_HANDLE ImageHandle) {
         "btl $31, %%ecx\n\t" // 3. Bit test bit 31 (Hypervisor Present Bit)
 
         : "=@ccc"(hypervisor)
-        : : "rax", "rbx", "rcx", "rdx"
+        : : "cc", "rax", "rbx", "rcx", "rdx"
     );
 
     IF_UNLIKE (hypervisor) goto _ret;
