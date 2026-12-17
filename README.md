@@ -167,7 +167,7 @@ clang -o loader.efi loader.c \
     -fno-common \
     -fdata-sections \
     -ffunction-sections \
-    -fstrict-aliasing \
+    -fno-strict-aliasing \
     -fomit-frame-pointer \
     -fvisibility=hidden \
     -fno-stack-protector \
@@ -202,7 +202,7 @@ gcc -o loader.efi loader.c ^
     -fno-common ^
     -fdata-sections ^
     -ffunction-sections ^
-    -fstrict-aliasing ^
+    -fno-strict-aliasing ^
     -fomit-frame-pointer ^
     -fvisibility=hidden ^
     -fno-stack-protector ^
